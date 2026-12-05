@@ -5,3 +5,9 @@
 [متن اصلی سؤال در کوئرا](https://quera.org/problemset/276) · [پاسخ پایتون با نمرهٔ 100](solution.py)
 
 شناسهٔ داوری: `25006823`
+
+<!-- publisher:topic:start -->
+## موضوع
+
+ساخت عدد با مجموع ارقام مشخص
+<!-- publisher:topic:end -->
