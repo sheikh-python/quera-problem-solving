@@ -11,6 +11,7 @@
 | ---: | --- | --- | --- | --- | --- |
 | 276 | طول و مجموع ارقام | متوسط | [کوئرا](https://quera.org/problemset/276) | [پاسخ](Medium/276/solution.py) | [جزئیات](Medium/276/README.md) |
 | 277 | اعداد هگزا دسیمال | متوسط | [کوئرا](https://quera.org/problemset/277) | [پاسخ](Medium/277/solution.py) | [جزئیات](Medium/277/README.md) |
+| 278 | انتقام از TA‌ سخت‌گیر | متوسط | [کوئرا](https://quera.org/problemset/278) | [پاسخ](Medium/278/solution.py) | [جزئیات](Medium/278/README.md) |
 | 280 | اعداد فیثاغورثی | متوسط | [کوئرا](https://quera.org/problemset/280) | [پاسخ](Medium/280/solution.py) | [جزئیات](Medium/280/README.md) |
 | 282 | کامل بودن یا نبودن | آسان | [کوئرا](https://quera.org/problemset/282) | [پاسخ](Easy/282/solution.py) | [جزئیات](Easy/282/README.md) |
 | 293 | اعداد اول | آسان | [کوئرا](https://quera.org/problemset/293) | [پاسخ](Easy/293/solution.py) | [جزئیات](Easy/293/README.md) |
