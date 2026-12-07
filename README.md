@@ -1,45 +1,87 @@
-# پاسخ‌های پایتون مسائل کوئرا
+<p align="center"><img src="assets/banner.svg" alt="Sheikh Python — Quera Problem Solving" width="100%"></p>
 
-این مخزن پاسخ‌های پایتون مسائل کوئرا را بر اساس درجهٔ سختی نگه می‌دارد. برای دیدن صورت کامل هر سؤال، از لینک منبع استفاده کنید.
+<h1 dir="rtl" align="right">حل مسائل کوئرا</h1>
 
-پاسخ‌های تازه پس از ثبت نمرهٔ ۱۰۰ در داوری کوئرا به فهرست اضافه می‌شوند. برای پاسخ‌های قدیمی، نمره‌ای بدون مدرک داوری در همین مخزن ادعا نشده است.
+<p dir="rtl" align="right">مرجعی برای تمرین حل مسئله و یادگیری از راه‌حل‌ها و آموزش‌های ویدئویی. پاسخ‌های کنونی با Python نوشته شده‌اند و هر سؤال می‌تواند در همان پوشه راه‌حل زبان‌های دیگر را نیز داشته باشد.</p>
 
-## فهرست پاسخ‌ها
+<h2 dir="rtl" align="right">مخزن در یک نگاه</h2>
 
-<!-- publisher:table:start -->
-| شناسه | سؤال | سختی | منبع | کد | توضیحات |
-| ---: | --- | --- | --- | --- | --- |
-| 276 | طول و مجموع ارقام | متوسط | [کوئرا](https://quera.org/problemset/276) | [پاسخ](Medium/276/solution.py) | [جزئیات](Medium/276/README.md) |
-| 277 | اعداد هگزا دسیمال | متوسط | [کوئرا](https://quera.org/problemset/277) | [پاسخ](Medium/277/solution.py) | [جزئیات](Medium/277/README.md) |
-| 278 | انتقام از TA‌ سخت‌گیر | متوسط | [کوئرا](https://quera.org/problemset/278) | [پاسخ](Medium/278/solution.py) | [جزئیات](Medium/278/README.md) |
-| 280 | اعداد فیثاغورثی | متوسط | [کوئرا](https://quera.org/problemset/280) | [پاسخ](Medium/280/solution.py) | [جزئیات](Medium/280/README.md) |
-| 282 | کامل بودن یا نبودن | آسان | [کوئرا](https://quera.org/problemset/282) | [پاسخ](Easy/282/solution.py) | [جزئیات](Easy/282/README.md) |
-| 293 | اعداد اول | آسان | [کوئرا](https://quera.org/problemset/293) | [پاسخ](Easy/293/solution.py) | [جزئیات](Easy/293/README.md) |
-| 588 | ماکزیمم | آسان | [کوئرا](https://quera.org/problemset/588) | [پاسخ](Easy/588/solution.py) | [جزئیات](Easy/588/README.md) |
-| 589 | فاکتوریل | آسان | [کوئرا](https://quera.org/problemset/589) | [پاسخ](Easy/589/solution.py) | [جزئیات](Easy/589/README.md) |
-| 591 | چاپ مربع | آسان | [کوئرا](https://quera.org/problemset/591) | [پاسخ](Easy/591/solution.py) | [جزئیات](Easy/591/README.md) |
-| 615 | تاریخ تولد | متوسط | [کوئرا](https://quera.org/problemset/615) | [پاسخ](Medium/615/solution.py) | [جزئیات](Medium/615/README.md) |
-| 616 | توان دو | آسان | [کوئرا](https://quera.org/problemset/616) | [پاسخ](Easy/616/solution.py) | [جزئیات](Easy/616/README.md) |
-| 617 | عدد خودمقلوب | آسان | [کوئرا](https://quera.org/problemset/617) | [پاسخ](Easy/617/solution.py) | [جزئیات](Easy/617/README.md) |
-| 649 | اول‌بینی | متوسط | [کوئرا](https://quera.org/problemset/649) | [پاسخ](Medium/649/solution.py) | [جزئیات](Medium/649/README.md) |
-| 2885 | یک سوال ساده | آسان | [کوئرا](https://quera.org/problemset/2885) | [پاسخ](Easy/2885/solution.py) | [جزئیات](Easy/2885/README.md) |
-| 3405 | چاپ برعکس | آسان | [کوئرا](https://quera.org/problemset/3405) | [پاسخ](Easy/3405/solution.py) | [جزئیات](Easy/3405/README.md) |
-| 3409 | جدول ضرب گنده | آسان | [کوئرا](https://quera.org/problemset/3409) | [پاسخ](Easy/3409/solution.py) | [جزئیات](Easy/3409/README.md) |
-| 3414 | دو نقطه خط | آسان | [کوئرا](https://quera.org/problemset/3414) | [پاسخ](Easy/3414/solution.py) | [جزئیات](Easy/3414/README.md) |
-| 3429 | یخدارچی | آسان | [کوئرا](https://quera.org/problemset/3429) | [پاسخ](Easy/3429/solution.py) | [جزئیات](Easy/3429/README.md) |
-| 3537 | سوال زرد | آسان | [کوئرا](https://quera.org/problemset/3537) | [پاسخ](Easy/3537/solution.py) | [جزئیات](Easy/3537/README.md) |
-| 3539 | تک‌رقمی | متوسط | [کوئرا](https://quera.org/problemset/3539) | [پاسخ](Medium/3539/solution.py) | [جزئیات](Medium/3539/README.md) |
-| 4065 | خر در چمن فراوونه!! | آسان | [کوئرا](https://quera.org/problemset/4065) | [پاسخ](Easy/4065/solution.py) | [جزئیات](Easy/4065/README.md) |
-| 6082 | آسمان شکر آباد | آسان | [کوئرا](https://quera.org/problemset/6082) | [پاسخ](Easy/6082/solution.py) | [جزئیات](Easy/6082/README.md) |
-| 9774 | عدد چاپ‌کن | سخت | [کوئرا](https://quera.org/problemset/9774) | [پاسخ](Hard/9774/solution.py) | [جزئیات](Hard/9774/README.md) |
-| 10162 | روز آزادی بیان در برره | آسان | [کوئرا](https://quera.org/problemset/10162) | [پاسخ](Easy/10162/solution.py) | [جزئیات](Easy/10162/README.md) |
-| 10230 | مشق امشب باقر | متوسط | [کوئرا](https://quera.org/problemset/10230) | [پاسخ](Medium/10230/solution.py) | [جزئیات](Medium/10230/README.md) |
-| 10325 | همایش زندگی بهتر | آسان | [کوئرا](https://quera.org/problemset/10325) | [پاسخ](Easy/10325/solution.py) | [جزئیات](Easy/10325/README.md) |
-| 28974 | ام سین | آسان | [کوئرا](https://quera.org/problemset/28974) | [پاسخ](Easy/28974/solution.py) | [جزئیات](Easy/28974/README.md) |
-| 87176 | بازی تفاضل | متوسط | [کوئرا](https://quera.org/problemset/87176) | [پاسخ](Medium/87176/solution.py) | [جزئیات](Medium/87176/README.md) |
-| 220659 | ریکاوری دیتا | آسان | [کوئرا](https://quera.org/problemset/220659) | [پاسخ](Easy/220659/solution.py) | [جزئیات](Easy/220659/README.md) |
-<!-- publisher:table:end -->
+<!-- AUTO:STATS:START -->
+<p align="center"><img alt="۲۹ سؤال یکتا" src="https://img.shields.io/badge/Problems-29-3b82f6?style=flat-square"> <img alt="۲۹ راه‌حل" src="https://img.shields.io/badge/Solutions-29-eab308?style=flat-square"> <img alt="۲۶ آموزش ویدئویی" src="https://img.shields.io/badge/Videos-26-ef4444?style=flat-square"></p>
 
-## مشارکت
+<p dir="rtl" align="right"><strong>۲۹ سؤال یکتا</strong> · ۲۹ راه‌حل · ۲۶ سؤال دارای آموزش ویدئویی · ۲۶ ویدئو</p>
 
-[راهنمای مشارکت](CONTRIBUTING.md)
+<p dir="rtl" align="right">🟢 آسان: ۱۹ &nbsp; 🟡 متوسط: ۹ &nbsp; 🔴 سخت: ۱</p>
+
+<p dir="rtl" align="right">توزیع سطح سختی: 🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟨🟨🟨🟨🟨🟨🟥</p>
+
+<p dir="rtl" align="right">زبان‌ها: <img alt="Python: ۲۹ راه‌حل" src="https://img.shields.io/badge/Python-29_solutions-3776ab?style=flat-square"> · ۱ زبان برنامه‌نویسی</p>
+<!-- AUTO:STATS:END -->
+
+<h2 dir="rtl" align="right">فهرست مسائل</h2>
+
+<p dir="rtl" align="right">برای دیدن سؤال‌ها، سطح دلخواه را باز کنید.</p>
+
+<!-- AUTO:EASY:START -->
+<details dir="rtl"><summary>🟢 مسائل آسان · 19 سؤال</summary>
+
+| شناسه | سؤال | دسترسی |
+| ---: | --- | --- |
+| <code dir="ltr">282</code> | [کامل بودن یا نبودن](Easy/282/README.md)<br>[↗ کوئرا](https://quera.org/problemset/282) | [🐍 Python](Easy/282/solution.py)<br>[▶ ویدئو](https://www.youtube.com/watch?v=EcUUGeRAqnM&list=PLW3DifA5LBkXWMQA9aXQUyswMww-W6XSC&index=4) |
+| <code dir="ltr">293</code> | [اعداد اول](Easy/293/README.md)<br>[↗ کوئرا](https://quera.org/problemset/293) | [🐍 Python](Easy/293/solution.py)<br>[▶ ویدئو](https://www.youtube.com/watch?v=yXodMi03ea4&list=PLW3DifA5LBkXWMQA9aXQUyswMww-W6XSC&index=5&t=15s) |
+| <code dir="ltr">588</code> | [ماکزیمم](Easy/588/README.md)<br>[↗ کوئرا](https://quera.org/problemset/588) | [🐍 Python](Easy/588/solution.py)<br>[▶ ویدئو](https://www.youtube.com/watch?v=AvYIqBl8BOM&list=PLW3DifA5LBkXWMQA9aXQUyswMww-W6XSC&index=2) |
+| <code dir="ltr">589</code> | [فاکتوریل](Easy/589/README.md)<br>[↗ کوئرا](https://quera.org/problemset/589) | [🐍 Python](Easy/589/solution.py)<br>[▶ ویدئو](https://www.youtube.com/watch?v=Ok3uhvMgbHk&list=PLW3DifA5LBkXWMQA9aXQUyswMww-W6XSC&index=8) |
+| <code dir="ltr">591</code> | [چاپ مربع](Easy/591/README.md)<br>[↗ کوئرا](https://quera.org/problemset/591) | [🐍 Python](Easy/591/solution.py)<br>[▶ ویدئو](https://www.youtube.com/watch?v=dkAh62syBIY&list=PLW3DifA5LBkXWMQA9aXQUyswMww-W6XSC&index=19&pp=iAQB) |
+| <code dir="ltr">616</code> | [توان دو](Easy/616/README.md)<br>[↗ کوئرا](https://quera.org/problemset/616) | [🐍 Python](Easy/616/solution.py)<br>[▶ ویدئو](https://www.youtube.com/watch?v=C4TwSPvs808&list=PLW3DifA5LBkXWMQA9aXQUyswMww-W6XSC&index=6) |
+| <code dir="ltr">617</code> | [عدد خودمقلوب](Easy/617/README.md)<br>[↗ کوئرا](https://quera.org/problemset/617) | [🐍 Python](Easy/617/solution.py)<br>[▶ ویدئو](https://www.youtube.com/watch?v=7lynOZI5bPE&list=PLW3DifA5LBkXWMQA9aXQUyswMww-W6XSC&index=7) |
+| <code dir="ltr">2885</code> | [یک سوال ساده](Easy/2885/README.md)<br>[↗ کوئرا](https://quera.org/problemset/2885) | [🐍 Python](Easy/2885/solution.py)<br>[▶ ویدئو](https://www.youtube.com/watch?v=UDS3ljHx82s&list=PLW3DifA5LBkXWMQA9aXQUyswMww-W6XSC&index=11&pp=gAQBiAQB) |
+| <code dir="ltr">3405</code> | [چاپ برعکس](Easy/3405/README.md)<br>[↗ کوئرا](https://quera.org/problemset/3405) | [🐍 Python](Easy/3405/solution.py)<br>[▶ ویدئو](https://www.youtube.com/watch?v=NA-8EViKrVU&list=PLW3DifA5LBkXWMQA9aXQUyswMww-W6XSC&index=17&t=397s&pp=iAQB) |
+| <code dir="ltr">3409</code> | [جدول ضرب گنده](Easy/3409/README.md)<br>[↗ کوئرا](https://quera.org/problemset/3409) | [🐍 Python](Easy/3409/solution.py)<br>[▶ ویدئو](https://www.youtube.com/watch?v=W2Ddr1rwK2M&list=PLW3DifA5LBkXWMQA9aXQUyswMww-W6XSC&index=14&pp=iAQB) |
+| <code dir="ltr">3414</code> | [دو نقطه خط](Easy/3414/README.md)<br>[↗ کوئرا](https://quera.org/problemset/3414) | [🐍 Python](Easy/3414/solution.py)<br>[▶ ویدئو](https://www.youtube.com/watch?v=4QZIhLxNJsU&list=PLW3DifA5LBkXWMQA9aXQUyswMww-W6XSC&index=18&pp=iAQB) |
+| <code dir="ltr">3429</code> | [یخدارچی](Easy/3429/README.md)<br>[↗ کوئرا](https://quera.org/problemset/3429) | [🐍 Python](Easy/3429/solution.py)<br>[▶ ویدئو](https://www.youtube.com/watch?v=WOy8wmbDYFM&list=PLW3DifA5LBkXWMQA9aXQUyswMww-W6XSC&index=11&pp=iAQB) |
+| <code dir="ltr">3537</code> | [سوال زرد](Easy/3537/README.md)<br>[↗ کوئرا](https://quera.org/problemset/3537) | [🐍 Python](Easy/3537/solution.py)<br>[▶ ویدئو](https://www.youtube.com/watch?v=ZIt-u6oSeYo&list=PLW3DifA5LBkXWMQA9aXQUyswMww-W6XSC&index=10&pp=gAQBiAQB) |
+| <code dir="ltr">4065</code> | [خر در چمن فراوونه!!](Easy/4065/README.md)<br>[↗ کوئرا](https://quera.org/problemset/4065) | [🐍 Python](Easy/4065/solution.py)<br>[▶ ویدئو](https://www.youtube.com/watch?v=YzKozW__9Fg&list=PLW3DifA5LBkXWMQA9aXQUyswMww-W6XSC&index=21&pp=iAQB) |
+| <code dir="ltr">6082</code> | [آسمان شکر آباد](Easy/6082/README.md)<br>[↗ کوئرا](https://quera.org/problemset/6082) | [🐍 Python](Easy/6082/solution.py)<br>[▶ ویدئو](https://www.youtube.com/watch?v=Ngd6x3g8FRU&list=PLW3DifA5LBkXWMQA9aXQUyswMww-W6XSC&index=23&pp=iAQB) |
+| <code dir="ltr">10162</code> | [روز آزادی بیان در برره](Easy/10162/README.md)<br>[↗ کوئرا](https://quera.org/problemset/10162) | [🐍 Python](Easy/10162/solution.py)<br>[▶ ویدئو](https://www.youtube.com/watch?v=1X1MXFlwouA&list=PLW3DifA5LBkXWMQA9aXQUyswMww-W6XSC&index=15&pp=iAQB) |
+| <code dir="ltr">10325</code> | [همایش زندگی بهتر](Easy/10325/README.md)<br>[↗ کوئرا](https://quera.org/problemset/10325) | [🐍 Python](Easy/10325/solution.py)<br>[▶ ویدئو](https://www.youtube.com/watch?v=tBSQAG8KTGc&list=PLW3DifA5LBkXWMQA9aXQUyswMww-W6XSC&index=20&pp=iAQB) |
+| <code dir="ltr">28974</code> | [ام سین](Easy/28974/README.md)<br>[↗ کوئرا](https://quera.org/problemset/28974) | [🐍 Python](Easy/28974/solution.py)<br>[▶ ویدئو](https://www.youtube.com/watch?v=KKx3XH5clKM&list=PLW3DifA5LBkXWMQA9aXQUyswMww-W6XSC&index=22&pp=iAQB) |
+| <code dir="ltr">220659</code> | [ریکاوری دیتا](Easy/220659/README.md)<br>[↗ کوئرا](https://quera.org/problemset/220659) | [🐍 Python](Easy/220659/solution.py)<br>[▶ ویدئو](https://www.youtube.com/watch?v=z8lKQGgMW0A&list=PLW3DifA5LBkXWMQA9aXQUyswMww-W6XSC&index=26&pp=iAQB) |
+
+</details>
+<!-- AUTO:EASY:END -->
+
+<!-- AUTO:MEDIUM:START -->
+<details dir="rtl"><summary>🟡 مسائل متوسط · 9 سؤال</summary>
+
+| شناسه | سؤال | دسترسی |
+| ---: | --- | --- |
+| <code dir="ltr">276</code> | [طول و مجموع ارقام](Medium/276/README.md)<br>[↗ کوئرا](https://quera.org/problemset/276) | [🐍 Python](Medium/276/solution.py) |
+| <code dir="ltr">277</code> | [اعداد هگزا دسیمال](Medium/277/README.md)<br>[↗ کوئرا](https://quera.org/problemset/277) | [🐍 Python](Medium/277/solution.py) |
+| <code dir="ltr">278</code> | [انتقام از TA‌ سخت‌گیر](Medium/278/README.md)<br>[↗ کوئرا](https://quera.org/problemset/278) | [🐍 Python](Medium/278/solution.py) |
+| <code dir="ltr">280</code> | [اعداد فیثاغورثی](Medium/280/README.md)<br>[↗ کوئرا](https://quera.org/problemset/280) | [🐍 Python](Medium/280/solution.py)<br>[▶ ویدئو](https://www.youtube.com/watch?v=Cg8CbwkbPfU&list=PLW3DifA5LBkXWMQA9aXQUyswMww-W6XSC&index=3) |
+| <code dir="ltr">615</code> | [تاریخ تولد](Medium/615/README.md)<br>[↗ کوئرا](https://quera.org/problemset/615) | [🐍 Python](Medium/615/solution.py)<br>[▶ ویدئو](https://www.youtube.com/watch?v=uUbIdyG5sho&list=PLW3DifA5LBkXWMQA9aXQUyswMww-W6XSC&index=10) |
+| <code dir="ltr">649</code> | [اول‌بینی](Medium/649/README.md)<br>[↗ کوئرا](https://quera.org/problemset/649) | [🐍 Python](Medium/649/solution.py)<br>[▶ ویدئو](https://www.youtube.com/watch?v=MSCZmJhOGMo&list=PLW3DifA5LBkXWMQA9aXQUyswMww-W6XSC&index=24&t=16s&pp=iAQB) |
+| <code dir="ltr">3539</code> | [تک‌رقمی](Medium/3539/README.md)<br>[↗ کوئرا](https://quera.org/problemset/3539) | [🐍 Python](Medium/3539/solution.py)<br>[▶ ویدئو](https://www.youtube.com/watch?v=H8A-VMBo-Bc&list=PLW3DifA5LBkXWMQA9aXQUyswMww-W6XSC&index=13&pp=iAQB) |
+| <code dir="ltr">10230</code> | [مشق امشب باقر](Medium/10230/README.md)<br>[↗ کوئرا](https://quera.org/problemset/10230) | [🐍 Python](Medium/10230/solution.py)<br>[▶ ویدئو](https://www.youtube.com/watch?v=qWQ9fOHl7CI&list=PLW3DifA5LBkXWMQA9aXQUyswMww-W6XSC&index=12&pp=iAQB) |
+| <code dir="ltr">87176</code> | [بازی تفاضل](Medium/87176/README.md)<br>[↗ کوئرا](https://quera.org/problemset/87176) | [🐍 Python](Medium/87176/solution.py)<br>[▶ ویدئو](https://www.youtube.com/watch?v=Q9D72eQ6Wcs&list=PLW3DifA5LBkXWMQA9aXQUyswMww-W6XSC&index=25&pp=iAQB) |
+
+</details>
+<!-- AUTO:MEDIUM:END -->
+
+<!-- AUTO:HARD:START -->
+<details dir="rtl"><summary>🔴 مسائل سخت · 1 سؤال</summary>
+
+| شناسه | سؤال | دسترسی |
+| ---: | --- | --- |
+| <code dir="ltr">9774</code> | [عدد چاپ‌کن](Hard/9774/README.md)<br>[↗ کوئرا](https://quera.org/problemset/9774) | [🐍 Python](Hard/9774/solution.py)<br>[▶ ویدئو](https://www.youtube.com/watch?v=281R7hf-kI8&list=PLW3DifA5LBkXWMQA9aXQUyswMww-W6XSC&index=16&pp=iAQB) |
+
+</details>
+<!-- AUTO:HARD:END -->
+
+<h2 dir="rtl" align="right">زبان‌ها و مشارکت</h2>
+
+<p dir="rtl" align="right">پاسخ‌های Python در دسترس‌اند؛ برای افزودن زبان دیگر یا بهبود آموزش‌ها، <a href="CONTRIBUTING.md">راهنمای مشارکت</a> را بخوانید.</p>
+
+<h2 dir="rtl" align="right">Sheikh Python</h2>
+
+<p dir="rtl" align="right"><a href="https://github.com/sheikh-python"><img alt="GitHub Sheikh Python" src="https://img.shields.io/badge/GitHub-Sheikh_Python-181717?style=flat-square&amp;logo=github"></a> <a href="https://www.youtube.com/@sheikh_python"><img alt="YouTube Sheikh Python" src="https://img.shields.io/badge/YouTube-Sheikh_Python-ff0033?style=flat-square&amp;logo=youtube"></a></p>

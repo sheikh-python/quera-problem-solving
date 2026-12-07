@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="320" viewBox="0 0 1200 320" role="img" aria-labelledby="title desc">
+<title id="title">QUERA PROBLEM SOLVING — SHEIKH PYTHON</title>
+<desc id="desc">Dark navy banner with blue and yellow Python-inspired geometric paths</desc>
+<defs><linearGradient id="bg" x2="1" y2="1"><stop stop-color="#0b1830"/><stop offset="1" stop-color="#142b4c"/></linearGradient><linearGradient id="accent"><stop stop-color="#4ca8e8"/><stop offset="1" stop-color="#f9c74f"/></linearGradient></defs>
+<rect width="1200" height="320" rx="24" fill="url(#bg)"/>
+<path d="M840 0h360v320H690" fill="none" stroke="#294665" stroke-width="2" opacity=".55"/>
+<circle cx="1030" cy="160" r="101" fill="none" stroke="#4ca8e8" stroke-width="2" opacity=".45"/>
+<circle cx="1030" cy="160" r="77" fill="none" stroke="#f9c74f" stroke-width="2" opacity=".55"/>
+<path d="M980 134h54q21 0 21-20v-9h-59q-17 0-17 17v12zm101 52h-54q-21 0-21 20v9h59q17 0 17-17v-12z" fill="#4ca8e8"/>
+<path d="M1006 145h69q13 0 13 13v22h-60q-22 0-22 21v13h-12q-14 0-14-14v-33q0-22 26-22z" fill="#f9c74f"/>
+<circle cx="1002" cy="120" r="4" fill="#0b1830"/><circle cx="1060" cy="200" r="4" fill="#0b1830"/>
+<rect x="64" y="61" width="5" height="42" rx="2" fill="url(#accent)"/>
+<text x="91" y="90" fill="#f9c74f" font-family="Segoe UI,Arial,sans-serif" font-size="21" font-weight="700" letter-spacing="5">SHEIKH PYTHON</text>
+<text x="64" y="171" fill="#ffffff" font-family="Segoe UI,Arial,sans-serif" font-size="48" font-weight="800" letter-spacing="2">QUERA PROBLEM SOLVING</text>
+<text x="67" y="224" fill="#b7cee4" font-family="Segoe UI,Arial,sans-serif" font-size="24" letter-spacing="2">Learn. Practice. Solve. Repeat.</text>
+<path d="M65 256h694" stroke="url(#accent)" stroke-width="3" stroke-linecap="round"/>
+</svg>
