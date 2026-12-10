@@ -7,15 +7,15 @@
 <h2 dir="rtl" align="right">مخزن در یک نگاه</h2>
 
 <!-- AUTO:STATS:START -->
-<p align="center"><img alt="۳۳ سؤال یکتا" src="https://img.shields.io/badge/Problems-33-3b82f6?style=flat-square"> <img alt="۳۳ راه‌حل" src="https://img.shields.io/badge/Solutions-33-eab308?style=flat-square"> <img alt="۲۶ آموزش ویدئویی" src="https://img.shields.io/badge/Videos-26-ef4444?style=flat-square"></p>
+<p align="center"><img alt="۳۴ سؤال یکتا" src="https://img.shields.io/badge/Problems-34-3b82f6?style=flat-square"> <img alt="۳۴ راه‌حل" src="https://img.shields.io/badge/Solutions-34-eab308?style=flat-square"> <img alt="۲۶ آموزش ویدئویی" src="https://img.shields.io/badge/Videos-26-ef4444?style=flat-square"></p>
 
-<p dir="rtl" align="right"><strong>۳۳ سؤال یکتا</strong> · ۳۳ راه‌حل · ۲۶ سؤال دارای آموزش ویدئویی · ۲۶ ویدئو</p>
+<p dir="rtl" align="right"><strong>۳۴ سؤال یکتا</strong> · ۳۴ راه‌حل · ۲۶ سؤال دارای آموزش ویدئویی · ۲۶ ویدئو</p>
 
-<p dir="rtl" align="right">🟢 آسان: ۲۰ (۶۰.۶٪) &nbsp; 🟡 متوسط: ۱۱ (۳۳.۳٪) &nbsp; 🔴 سخت: ۲ (۶.۱٪)</p>
+<p dir="rtl" align="right">🟢 آسان: ۲۰ (۵۸.۸٪) &nbsp; 🟡 متوسط: ۱۲ (۳۵.۳٪) &nbsp; 🔴 سخت: ۲ (۵.۹٪)</p>
 
-<p align="center"><img src="assets/difficulty-stats.svg" alt="نمودار توزیع سطح سختی مسائل: ۲۰ آسان، ۱۱ متوسط، ۲ سخت" width="100%"></p>
+<p align="center"><img src="assets/difficulty-stats.svg" alt="نمودار توزیع سطح سختی مسائل: ۲۰ آسان، ۱۲ متوسط، ۲ سخت" width="100%"></p>
 
-<p dir="rtl" align="right">زبان‌ها: <img alt="Python: ۳۳ راه‌حل" src="https://img.shields.io/badge/Python-33_solutions-3776ab?style=flat-square"> · ۱ زبان برنامه‌نویسی</p>
+<p dir="rtl" align="right">زبان‌ها: <img alt="Python: ۳۴ راه‌حل" src="https://img.shields.io/badge/Python-34_solutions-3776ab?style=flat-square"> · ۱ زبان برنامه‌نویسی</p>
 <!-- AUTO:STATS:END -->
 
 <h2 dir="rtl" align="right">فهرست مسائل</h2>
@@ -52,7 +52,7 @@
 <!-- AUTO:EASY:END -->
 
 <!-- AUTO:MEDIUM:START -->
-<details dir="rtl"><summary>🟡 مسائل متوسط · 11 سؤال</summary>
+<details dir="rtl"><summary>🟡 مسائل متوسط · 12 سؤال</summary>
 
 | شناسه | سؤال | دسترسی |
 | ---: | --- | --- |
@@ -62,6 +62,7 @@
 | <code dir="ltr">280</code> | [اعداد فیثاغورثی](Medium/280/README.md)<br>[↗ کوئرا](https://quera.org/problemset/280) | [🐍 Python](Medium/280/solution.py)<br>[▶ ویدئو](https://www.youtube.com/watch?v=Cg8CbwkbPfU&list=PLW3DifA5LBkXWMQA9aXQUyswMww-W6XSC&index=3) |
 | <code dir="ltr">291</code> | [زیررشته مشترک ساده](Medium/291/README.md)<br>[↗ کوئرا](https://quera.org/problemset/291) | [🐍 Python](Medium/291/solution.py) |
 | <code dir="ltr">292</code> | [کار با اعداد اعشاری](Medium/292/README.md)<br>[↗ کوئرا](https://quera.org/problemset/292) | [🐍 Python](Medium/292/solution.py) |
+| <code dir="ltr">294</code> | [معادله درجه دو](Medium/294/README.md)<br>[↗ کوئرا](https://quera.org/problemset/294) | [🐍 Python](Medium/294/solution.py) |
 | <code dir="ltr">615</code> | [تاریخ تولد](Medium/615/README.md)<br>[↗ کوئرا](https://quera.org/problemset/615) | [🐍 Python](Medium/615/solution.py)<br>[▶ ویدئو](https://www.youtube.com/watch?v=uUbIdyG5sho&list=PLW3DifA5LBkXWMQA9aXQUyswMww-W6XSC&index=10) |
 | <code dir="ltr">649</code> | [اول‌بینی](Medium/649/README.md)<br>[↗ کوئرا](https://quera.org/problemset/649) | [🐍 Python](Medium/649/solution.py)<br>[▶ ویدئو](https://www.youtube.com/watch?v=MSCZmJhOGMo&list=PLW3DifA5LBkXWMQA9aXQUyswMww-W6XSC&index=24&t=16s&pp=iAQB) |
 | <code dir="ltr">3539</code> | [تک‌رقمی](Medium/3539/README.md)<br>[↗ کوئرا](https://quera.org/problemset/3539) | [🐍 Python](Medium/3539/solution.py)<br>[▶ ویدئو](https://www.youtube.com/watch?v=H8A-VMBo-Bc&list=PLW3DifA5LBkXWMQA9aXQUyswMww-W6XSC&index=13&pp=iAQB) |
