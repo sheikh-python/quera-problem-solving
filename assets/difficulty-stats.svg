@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="840" height="148" viewBox="0 0 840 148" role="img" aria-labelledby="stats-title stats-desc">
-<title id="stats-title">Difficulty Distribution — 38 Problems</title>
-<desc id="stats-desc">Easy: 21 (55.3%), Medium: 14 (36.8%), Hard: 3 (7.9%)</desc>
+<title id="stats-title">Difficulty Distribution — 39 Problems</title>
+<desc id="stats-desc">Easy: 22 (56.4%), Medium: 14 (35.9%), Hard: 3 (7.7%)</desc>
 <defs>
   <linearGradient id="cardBg" x1="0" y1="0" x2="1" y2="1">
     <stop offset="0%" stop-color="#0b1830"/>
@@ -11,20 +11,20 @@
 <rect x="1" y="1" width="838" height="146" rx="16" fill="url(#cardBg)" stroke="#294665" stroke-width="1.5"/>
 <rect x="32" y="24" width="4" height="18" rx="2" fill="#4ca8e8"/>
 <text x="44" y="38" fill="#f9c74f" font-family="Segoe UI,Arial,sans-serif" font-size="13" font-weight="700" letter-spacing="1.6">DIFFICULTY DISTRIBUTION</text>
-<text x="808" y="38" text-anchor="end" fill="#b7cee4" font-family="Segoe UI,Arial,sans-serif" font-size="13" font-weight="600">Total: 38 Problems</text>
+<text x="808" y="38" text-anchor="end" fill="#b7cee4" font-family="Segoe UI,Arial,sans-serif" font-size="13" font-weight="600">Total: 39 Problems</text>
 <rect x="32" y="58" width="776" height="16" rx="8" fill="#1b3554"/>
 <g clip-path="url(#barClip)">
-  <rect x="32.00" y="58" width="428.84" height="16" fill="#2da44e"/>
-  <rect x="460.84" y="58" width="285.89" height="16" fill="#f9c74f"/>
-  <rect x="746.74" y="58" width="61.26" height="16" fill="#ef4444"/>
+  <rect x="32.00" y="58" width="437.74" height="16" fill="#2da44e"/>
+  <rect x="469.74" y="58" width="278.56" height="16" fill="#f9c74f"/>
+  <rect x="748.31" y="58" width="59.69" height="16" fill="#ef4444"/>
 </g>
 <circle cx="40" cy="108" r="6" fill="#2da44e"/>
 <text x="54" y="113" fill="#ffffff" font-family="Segoe UI,Arial,sans-serif" font-size="14" font-weight="700">Easy</text>
-<text x="54" y="131" fill="#b7cee4" font-family="Segoe UI,Arial,sans-serif" font-size="13">21 (55.3%)</text>
+<text x="54" y="131" fill="#b7cee4" font-family="Segoe UI,Arial,sans-serif" font-size="13">22 (56.4%)</text>
 <circle cx="318" cy="108" r="6" fill="#f9c74f"/>
 <text x="332" y="113" fill="#ffffff" font-family="Segoe UI,Arial,sans-serif" font-size="14" font-weight="700">Medium</text>
-<text x="332" y="131" fill="#b7cee4" font-family="Segoe UI,Arial,sans-serif" font-size="13">14 (36.8%)</text>
+<text x="332" y="131" fill="#b7cee4" font-family="Segoe UI,Arial,sans-serif" font-size="13">14 (35.9%)</text>
 <circle cx="596" cy="108" r="6" fill="#ef4444"/>
 <text x="610" y="113" fill="#ffffff" font-family="Segoe UI,Arial,sans-serif" font-size="14" font-weight="700">Hard</text>
-<text x="610" y="131" fill="#b7cee4" font-family="Segoe UI,Arial,sans-serif" font-size="13">3 (7.9%)</text>
+<text x="610" y="131" fill="#b7cee4" font-family="Segoe UI,Arial,sans-serif" font-size="13">3 (7.7%)</text>
 </svg>
