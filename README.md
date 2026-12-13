@@ -7,15 +7,15 @@
 <h2 dir="rtl" align="right">مخزن در یک نگاه</h2>
 
 <!-- AUTO:STATS:START -->
-<p align="center"><img alt="۴۲ سؤال یکتا" src="https://img.shields.io/badge/Problems-42-3b82f6?style=flat-square"> <img alt="۴۲ راه‌حل" src="https://img.shields.io/badge/Solutions-42-eab308?style=flat-square"> <img alt="۲۶ آموزش ویدئویی" src="https://img.shields.io/badge/Videos-26-ef4444?style=flat-square"></p>
+<p align="center"><img alt="۴۳ سؤال یکتا" src="https://img.shields.io/badge/Problems-43-3b82f6?style=flat-square"> <img alt="۴۳ راه‌حل" src="https://img.shields.io/badge/Solutions-43-eab308?style=flat-square"> <img alt="۲۶ آموزش ویدئویی" src="https://img.shields.io/badge/Videos-26-ef4444?style=flat-square"></p>
 
-<p dir="rtl" align="right"><strong>۴۲ سؤال یکتا</strong> · ۴۲ راه‌حل · ۲۶ سؤال دارای آموزش ویدئویی · ۲۶ ویدئو</p>
+<p dir="rtl" align="right"><strong>۴۳ سؤال یکتا</strong> · ۴۳ راه‌حل · ۲۶ سؤال دارای آموزش ویدئویی · ۲۶ ویدئو</p>
 
-<p dir="rtl" align="right">🟢 آسان: ۲۳ (۵۴.۸٪) &nbsp; 🟡 متوسط: ۱۶ (۳۸.۱٪) &nbsp; 🔴 سخت: ۳ (۷.۱٪)</p>
+<p dir="rtl" align="right">🟢 آسان: ۲۴ (۵۵.۸٪) &nbsp; 🟡 متوسط: ۱۶ (۳۷.۲٪) &nbsp; 🔴 سخت: ۳ (۷.۰٪)</p>
 
-<p align="center"><img src="assets/difficulty-stats.svg" alt="نمودار توزیع سطح سختی مسائل: ۲۳ آسان، ۱۶ متوسط، ۳ سخت" width="100%"></p>
+<p align="center"><img src="assets/difficulty-stats.svg" alt="نمودار توزیع سطح سختی مسائل: ۲۴ آسان، ۱۶ متوسط، ۳ سخت" width="100%"></p>
 
-<p dir="rtl" align="right">زبان‌ها: <img alt="Python: ۴۲ راه‌حل" src="https://img.shields.io/badge/Python-42_solutions-3776ab?style=flat-square"> · ۱ زبان برنامه‌نویسی</p>
+<p dir="rtl" align="right">زبان‌ها: <img alt="Python: ۴۳ راه‌حل" src="https://img.shields.io/badge/Python-43_solutions-3776ab?style=flat-square"> · ۱ زبان برنامه‌نویسی</p>
 <!-- AUTO:STATS:END -->
 
 <h2 dir="rtl" align="right">فهرست مسائل</h2>
@@ -23,12 +23,13 @@
 <p dir="rtl" align="right">برای دیدن سؤال‌ها، سطح دلخواه را باز کنید.</p>
 
 <!-- AUTO:EASY:START -->
-<details dir="rtl"><summary>🟢 مسائل آسان · 23 سؤال</summary>
+<details dir="rtl"><summary>🟢 مسائل آسان · 24 سؤال</summary>
 
 | شناسه | سؤال | دسترسی |
 | ---: | --- | --- |
 | <code dir="ltr">279</code> | [محاسبه‌ی پیچیده](Easy/279/README.md)<br>[↗ کوئرا](https://quera.org/problemset/279) | [🐍 Python](Easy/279/solution.py) |
 | <code dir="ltr">282</code> | [کامل بودن یا نبودن](Easy/282/README.md)<br>[↗ کوئرا](https://quera.org/problemset/282) | [🐍 Python](Easy/282/solution.py)<br>[▶ ویدئو](https://www.youtube.com/watch?v=EcUUGeRAqnM&list=PLW3DifA5LBkXWMQA9aXQUyswMww-W6XSC&index=4) |
+| <code dir="ltr">283</code> | [مربع توخالی](Easy/283/README.md)<br>[↗ کوئرا](https://quera.org/problemset/283) | [🐍 Python](Easy/283/solution.py) |
 | <code dir="ltr">293</code> | [اعداد اول](Easy/293/README.md)<br>[↗ کوئرا](https://quera.org/problemset/293) | [🐍 Python](Easy/293/solution.py)<br>[▶ ویدئو](https://www.youtube.com/watch?v=yXodMi03ea4&list=PLW3DifA5LBkXWMQA9aXQUyswMww-W6XSC&index=5&t=15s) |
 | <code dir="ltr">296</code> | [مربع خاص](Easy/296/README.md)<br>[↗ کوئرا](https://quera.org/problemset/296) | [🐍 Python](Easy/296/solution.py) |
 | <code dir="ltr">303</code> | [دنباله‌ی فیبوناچی](Easy/303/README.md)<br>[↗ کوئرا](https://quera.org/problemset/303) | [🐍 Python](Easy/303/solution.py) |
