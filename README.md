@@ -7,15 +7,15 @@
 <h2 dir="rtl" align="right">مخزن در یک نگاه</h2>
 
 <!-- AUTO:STATS:START -->
-<p align="center"><img alt="۵۵ سؤال یکتا" src="https://img.shields.io/badge/Problems-55-3b82f6?style=flat-square"> <img alt="۵۵ راه‌حل" src="https://img.shields.io/badge/Solutions-55-eab308?style=flat-square"> <img alt="۲۶ آموزش ویدئویی" src="https://img.shields.io/badge/Videos-26-ef4444?style=flat-square"></p>
+<p align="center"><img alt="۵۶ سؤال یکتا" src="https://img.shields.io/badge/Problems-56-3b82f6?style=flat-square"> <img alt="۵۶ راه‌حل" src="https://img.shields.io/badge/Solutions-56-eab308?style=flat-square"> <img alt="۲۶ آموزش ویدئویی" src="https://img.shields.io/badge/Videos-26-ef4444?style=flat-square"></p>
 
-<p dir="rtl" align="right"><strong>۵۵ سؤال یکتا</strong> · ۵۵ راه‌حل · ۲۶ سؤال دارای آموزش ویدئویی · ۲۶ ویدئو</p>
+<p dir="rtl" align="right"><strong>۵۶ سؤال یکتا</strong> · ۵۶ راه‌حل · ۲۶ سؤال دارای آموزش ویدئویی · ۲۶ ویدئو</p>
 
-<p dir="rtl" align="right">🟢 آسان: ۲۶ (۴۷.۳٪) &nbsp; 🟡 متوسط: ۲۰ (۳۶.۴٪) &nbsp; 🔴 سخت: ۹ (۱۶.۴٪)</p>
+<p dir="rtl" align="right">🟢 آسان: ۲۶ (۴۶.۴٪) &nbsp; 🟡 متوسط: ۲۰ (۳۵.۷٪) &nbsp; 🔴 سخت: ۱۰ (۱۷.۹٪)</p>
 
-<p align="center"><img src="assets/difficulty-stats.svg" alt="نمودار توزیع سطح سختی مسائل: ۲۶ آسان، ۲۰ متوسط، ۹ سخت" width="100%"></p>
+<p align="center"><img src="assets/difficulty-stats.svg" alt="نمودار توزیع سطح سختی مسائل: ۲۶ آسان، ۲۰ متوسط، ۱۰ سخت" width="100%"></p>
 
-<p dir="rtl" align="right">زبان‌ها: <img alt="Python: ۵۵ راه‌حل" src="https://img.shields.io/badge/Python-55_solutions-3776ab?style=flat-square"> · ۱ زبان برنامه‌نویسی</p>
+<p dir="rtl" align="right">زبان‌ها: <img alt="Python: ۵۶ راه‌حل" src="https://img.shields.io/badge/Python-56_solutions-3776ab?style=flat-square"> · ۱ زبان برنامه‌نویسی</p>
 <!-- AUTO:STATS:END -->
 
 <h2 dir="rtl" align="right">فهرست مسائل</h2>
@@ -87,7 +87,7 @@
 <!-- AUTO:MEDIUM:END -->
 
 <!-- AUTO:HARD:START -->
-<details dir="rtl"><summary>🔴 مسائل سخت · 9 سؤال</summary>
+<details dir="rtl"><summary>🔴 مسائل سخت · 10 سؤال</summary>
 
 | شناسه | سؤال | دسترسی |
 | ---: | --- | --- |
@@ -97,6 +97,7 @@
 | <code dir="ltr">364</code> | [مثلث‌ مثلثی](Hard/364/README.md)<br>[↗ کوئرا](https://quera.org/problemset/364) | [🐍 Python](Hard/364/solution.py) |
 | <code dir="ltr">398</code> | [خاک برداری](Hard/398/README.md)<br>[↗ کوئرا](https://quera.org/problemset/398) | [🐍 Python](Hard/398/solution.py) |
 | <code dir="ltr">440</code> | [آقای مهندس وارد می‌شود](Hard/440/README.md)<br>[↗ کوئرا](https://quera.org/problemset/440) | [🐍 Python](Hard/440/solution.py) |
+| <code dir="ltr">443</code> | [چک برگشتی](Hard/443/README.md)<br>[↗ کوئرا](https://quera.org/problemset/443) | [🐍 Python](Hard/443/solution.py) |
 | <code dir="ltr">444</code> | [مادر بزرگ](Hard/444/README.md)<br>[↗ کوئرا](https://quera.org/problemset/444) | [🐍 Python](Hard/444/solution.py) |
 | <code dir="ltr">511</code> | [زمستان](Hard/511/README.md)<br>[↗ کوئرا](https://quera.org/problemset/511) | [🐍 Python](Hard/511/solution.py) |
 | <code dir="ltr">9774</code> | [عدد چاپ‌کن](Hard/9774/README.md)<br>[↗ کوئرا](https://quera.org/problemset/9774) | [🐍 Python](Hard/9774/solution.py)<br>[▶ ویدئو](https://www.youtube.com/watch?v=281R7hf-kI8&list=PLW3DifA5LBkXWMQA9aXQUyswMww-W6XSC&index=16&pp=iAQB) |
