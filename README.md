@@ -7,15 +7,15 @@
 <h2 dir="rtl" align="right">مخزن در یک نگاه</h2>
 
 <!-- AUTO:STATS:START -->
-<p align="center"><img alt="۶۰ سؤال یکتا" src="https://img.shields.io/badge/Problems-60-3b82f6?style=flat-square"> <img alt="۶۰ راه‌حل" src="https://img.shields.io/badge/Solutions-60-eab308?style=flat-square"> <img alt="۲۶ آموزش ویدئویی" src="https://img.shields.io/badge/Videos-26-ef4444?style=flat-square"></p>
+<p align="center"><img alt="۶۱ سؤال یکتا" src="https://img.shields.io/badge/Problems-61-3b82f6?style=flat-square"> <img alt="۶۱ راه‌حل" src="https://img.shields.io/badge/Solutions-61-eab308?style=flat-square"> <img alt="۲۶ آموزش ویدئویی" src="https://img.shields.io/badge/Videos-26-ef4444?style=flat-square"></p>
 
-<p dir="rtl" align="right"><strong>۶۰ سؤال یکتا</strong> · ۶۰ راه‌حل · ۲۶ سؤال دارای آموزش ویدئویی · ۲۶ ویدئو</p>
+<p dir="rtl" align="right"><strong>۶۱ سؤال یکتا</strong> · ۶۱ راه‌حل · ۲۶ سؤال دارای آموزش ویدئویی · ۲۶ ویدئو</p>
 
-<p dir="rtl" align="right">🟢 آسان: ۲۷ (۴۵.۰٪) &nbsp; 🟡 متوسط: ۲۲ (۳۶.۷٪) &nbsp; 🔴 سخت: ۱۱ (۱۸.۳٪)</p>
+<p dir="rtl" align="right">🟢 آسان: ۲۷ (۴۴.۳٪) &nbsp; 🟡 متوسط: ۲۳ (۳۷.۷٪) &nbsp; 🔴 سخت: ۱۱ (۱۸.۰٪)</p>
 
-<p align="center"><img src="assets/difficulty-stats.svg" alt="نمودار توزیع سطح سختی مسائل: ۲۷ آسان، ۲۲ متوسط، ۱۱ سخت" width="100%"></p>
+<p align="center"><img src="assets/difficulty-stats.svg" alt="نمودار توزیع سطح سختی مسائل: ۲۷ آسان، ۲۳ متوسط، ۱۱ سخت" width="100%"></p>
 
-<p dir="rtl" align="right">زبان‌ها: <img alt="Python: ۶۰ راه‌حل" src="https://img.shields.io/badge/Python-60_solutions-3776ab?style=flat-square"> · ۱ زبان برنامه‌نویسی</p>
+<p dir="rtl" align="right">زبان‌ها: <img alt="Python: ۶۱ راه‌حل" src="https://img.shields.io/badge/Python-61_solutions-3776ab?style=flat-square"> · ۱ زبان برنامه‌نویسی</p>
 <!-- AUTO:STATS:END -->
 
 <h2 dir="rtl" align="right">فهرست مسائل</h2>
@@ -59,7 +59,7 @@
 <!-- AUTO:EASY:END -->
 
 <!-- AUTO:MEDIUM:START -->
-<details dir="rtl"><summary>🟡 مسائل متوسط · 22 سؤال</summary>
+<details dir="rtl"><summary>🟡 مسائل متوسط · 23 سؤال</summary>
 
 | شناسه | سؤال | دسترسی |
 | ---: | --- | --- |
@@ -78,6 +78,7 @@
 | <code dir="ltr">367</code> | [حمله به کشور دور](Medium/367/README.md)<br>[↗ کوئرا](https://quera.org/problemset/367) | [🐍 Python](Medium/367/solution.py) |
 | <code dir="ltr">368</code> | [خانه هزار اتاق](Medium/368/README.md)<br>[↗ کوئرا](https://quera.org/problemset/368) | [🐍 Python](Medium/368/solution.py) |
 | <code dir="ltr">397</code> | [دنباله متوازن](Medium/397/README.md)<br>[↗ کوئرا](https://quera.org/problemset/397) | [🐍 Python](Medium/397/solution.py) |
+| <code dir="ltr">399</code> | [چرخ بازی](Medium/399/README.md)<br>[↗ کوئرا](https://quera.org/problemset/399) | [🐍 Python](Medium/399/solution.py) |
 | <code dir="ltr">590</code> | [ب.م.م و ک.م.م](Medium/590/README.md)<br>[↗ کوئرا](https://quera.org/problemset/590) | [🐍 Python](Medium/590/solution.py) |
 | <code dir="ltr">594</code> | [مبنا](Medium/594/README.md)<br>[↗ کوئرا](https://quera.org/problemset/594) | [🐍 Python](Medium/594/solution.py) |
 | <code dir="ltr">615</code> | [تاریخ تولد](Medium/615/README.md)<br>[↗ کوئرا](https://quera.org/problemset/615) | [🐍 Python](Medium/615/solution.py)<br>[▶ ویدئو](https://www.youtube.com/watch?v=uUbIdyG5sho&list=PLW3DifA5LBkXWMQA9aXQUyswMww-W6XSC&index=10) |
